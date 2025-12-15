@@ -128,6 +128,9 @@ User Message → LLM Router → Tool Selection → Tool Execution → LLM Respon
 
 ## 📸 Screenshots
 
+### Chat Interface
+![Chat Page](screenshots/ChatPage.png)
+
 ### Evaluation Dashboard
 ![Dashboard Results](screenshots/Results.png)
 
